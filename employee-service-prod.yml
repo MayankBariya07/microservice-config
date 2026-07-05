@@ -1,0 +1,8 @@
+server:
+  port: 9097
+
+info:
+  app:
+    name: Employee Service
+    description: Employee service project Production environment
+    version: 1.0.0

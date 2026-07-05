@@ -1,0 +1,8 @@
+server:
+  port: 9099
+
+info:
+  app:
+    name: Employee Service
+    description: Employee service project Dev environment
+    version: 1.0.0

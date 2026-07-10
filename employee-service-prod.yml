@@ -4,5 +4,5 @@ server:
 info:
   app:
     name: Employee Service
-    description: Employee service project Production environment (Testing Refresh properties)
+    description: Employee service project Production environment (Testing)
     version: 1.0.0
